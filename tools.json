@@ -1,0 +1,279 @@
+{
+  "tools": [
+    {
+      "id": "hnd-001",
+      "name": "Rubber Mallet",
+      "barcode": "9900112233",
+      "category": "Hand Tools",
+      "icon": "🔨",
+      "stock": 3,
+      "description": "Non-marring solid rubber head mallet for gentle striking and assembly.",
+      "specs": "16 oz Rubber Head, Fiberglass Handle",
+      "notes": ""
+    },
+    {
+      "id": "hnd-002",
+      "name": "Long Nose",
+      "barcode": "9900112244",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 1,
+      "description": "Tapered long nose pliers for precision gripping, bending, and reaching tight spaces.",
+      "specs": "8-inch length, Serrated jaws, Side cutter",
+      "notes": ""
+    },
+    {
+      "id": "hnd-003",
+      "name": "Wire Stripper",
+      "barcode": "9900112255",
+      "category": "Hand Tools",
+      "icon": "✂️",
+      "stock": 1,
+      "description": "Precision wire stripper and cutter for stranded and solid electrical wires.",
+      "specs": "10-22 AWG capacity, Ergonomic cushioned grip",
+      "notes": ""
+    },
+    {
+      "id": "pwr-001",
+      "name": "Power Torque",
+      "barcode": "8800112233",
+      "category": "Power Tools",
+      "icon": "⚡",
+      "stock": 1,
+      "description": "High performance 20V Max cordless drill/driver. Keyless chuck.",
+      "specs": "20V Max, 2-Speed, 1/2-inch Chuck",
+      "notes": ""
+    },
+    {
+      "id": "hnd-004",
+      "name": "Allen Wrench",
+      "barcode": "9900112266",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 10,
+      "description": "L-shaped hex key wrench for hexagonal socket screws and bolts.",
+      "specs": "Metric & SAE sizes, Heat-treated alloy steel",
+      "notes": ""
+    },
+    {
+      "id": "hnd-005",
+      "name": "Combination Wrench",
+      "barcode": "9900112277",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 1,
+      "description": "Chrome-vanadium steel wrench with open-end and 12-point box-end.",
+      "specs": "15° offset box end, Full polish chrome finish",
+      "notes": ""
+    },
+    {
+      "id": "hnd-006",
+      "name": "Valve Lapping Grinding Sticks",
+      "barcode": "9900112288",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 6,
+      "description": "Dual-end suction cup lapping sticks for hand-grinding engine valves.",
+      "specs": "Hardwood shaft, Oil & grease-resistant rubber cups",
+      "notes": ""
+    },
+    {
+      "id": "hnd-007",
+      "name": "Oil Filter Wrench",
+      "barcode": "9900112299",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 1,
+      "description": "Heavy-duty strap/band wrench for removing stubborn spin-on oil filters.",
+      "specs": "Adjustable 2-7/8\" to 3-7/8\" diameter, Swivel handle",
+      "notes": ""
+    },
+    {
+      "id": "hnd-008",
+      "name": "Spark Plug Socket Wrench",
+      "barcode": "9900112300",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 2,
+      "description": "Deep-well socket with internal rubber insert to protect and hold spark plugs.",
+      "specs": "3/8\" Drive, 5/8\" & 13/16\" sizes, Chrome vanadium",
+      "notes": ""
+    },
+    {
+      "id": "hnd-009",
+      "name": "Extension",
+      "barcode": "9900112311",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 1,
+      "description": "Drive extension bar for reaching recessed fasteners and spark plugs.",
+      "specs": "3/8\" Drive, 6-inch length, Knurled grip",
+      "notes": ""
+    },
+    {
+      "id": "hnd-010",
+      "name": "Feeler Gauge",
+      "barcode": "9900112322",
+      "category": "Hand Tools",
+      "icon": "📏",
+      "stock": 1,
+      "description": "Foldable multi-blade precision gauge for measuring valve and spark plug gaps.",
+      "specs": "32 Tapered steel blades, 0.0015\" to 0.035\" (Metric/SAE)",
+      "notes": ""
+    },
+    {
+      "id": "hnd-011",
+      "name": "Piston Ring Compressor",
+      "barcode": "9900112333",
+      "category": "Hand Tools",
+      "icon": "🔧",
+      "stock": 3,
+      "description": "Ratcheting spring-steel band tool for safely installing pistons into cylinders.",
+      "specs": "3-inch height, 2-1/8\" to 5\" capacity, Square drive key",
+      "notes": ""
+    },
+    {
+      "id": "mat-001",
+      "name": "Alligator Clip",
+      "barcode": "7700112233",
+      "category": "Materials",
+      "icon": "🔌",
+      "stock": 50,
+      "description": "Insulated spring-loaded metal clips for temporary electrical test connections.",
+      "specs": "Red & Black PVC boots, Copper-plated steel jaws",
+      "notes": ""
+    },
+    {
+      "id": "mat-002",
+      "name": "Cable Clamps",
+      "barcode": "7700112244",
+      "category": "Materials",
+      "icon": "🔩",
+      "stock": 1,
+      "description": "Cushioned P-style mounting clamps for securing wires, hoses, and cables.",
+      "specs": "Stainless steel with EPDM rubber cushion, Assorted sizes",
+      "notes": ""
+    },
+    {
+      "id": "hnd-012",
+      "name": "Electrical Tester",
+      "barcode": "9900112344",
+      "category": "Hand Tools",
+      "icon": "⚡",
+      "stock": 2,
+      "description": "Circuit test light and voltage tester for diagnosing automotive and home wiring.",
+      "specs": "6V-24V DC range, Heavy-duty ground clip, Insulated probe",
+      "notes": ""
+    },
+    {
+      "id": "mat-003",
+      "name": "Female Terminals",
+      "barcode": "7700112255",
+      "category": "Materials",
+      "icon": "🔩",
+      "stock": 100,
+      "description": "Insulated female quick-disconnect crimp spade wire terminals.",
+      "specs": "16-14 AWG (Blue), Tin-plated brass, Vinyl insulation",
+      "notes": ""
+    },
+    {
+      "id": "mat-004",
+      "name": "Male Terminals",
+      "barcode": "7700112266",
+      "category": "Materials",
+      "icon": "🔩",
+      "stock": 100,
+      "description": "Insulated male quick-disconnect crimp spade wire terminals.",
+      "specs": "16-14 AWG (Blue), Tin-plated brass, Vinyl insulation",
+      "notes": ""
+    },
+    {
+      "id": "mat-005",
+      "name": "Wire",
+      "barcode": "7700112277",
+      "category": "Materials",
+      "icon": "〰️",
+      "stock": 5,
+      "description": "Stranded copper automotive and electrical hookup wire.",
+      "specs": "16 AWG Stranded Copper, PVC Jacket",
+      "notes": "Quantity measured in meters (5 meters max)"
+    },
+    {
+      "id": "hnd-013",
+      "name": "Steel Brush",
+      "barcode": "9900112355",
+      "category": "Hand Tools",
+      "icon": "🧹",
+      "stock": 1,
+      "description": "Heavy-duty wire bristle brush for removing rust, paint, and carbon deposits.",
+      "specs": "Carbon steel bristles, Ergonomic curved handle",
+      "notes": ""
+    },
+    {
+      "id": "hnd-014",
+      "name": "Socket Set",
+      "barcode": "9900112366",
+      "category": "Hand Tools",
+      "icon": "🧰",
+      "stock": 3,
+      "description": "Complete ratchet and metric/SAE socket assortment in molded carrying case.",
+      "specs": "3/8\" & 1/4\" Drive, 40-Piece Set, Chrome Vanadium",
+      "notes": ""
+    },
+    {
+      "id": "mat-006",
+      "name": "Relay Socket",
+      "barcode": "7700112288",
+      "category": "Materials",
+      "icon": "🔌",
+      "stock": 2,
+      "description": "5-pin automotive relay harness socket with pre-wired color-coded leads.",
+      "specs": "12V/24V 5-Pin Interlocking Base",
+      "notes": ""
+    },
+    {
+      "id": "mat-007",
+      "name": "Piston Ring",
+      "barcode": "7700112299",
+      "category": "Materials",
+      "icon": "⭕",
+      "stock": 1,
+      "description": "Engine piston compression and oil control ring set.",
+      "specs": "Standard Bore, Cast Iron / Steel Alloy",
+      "notes": ""
+    },
+    {
+      "id": "mat-008",
+      "name": "Relay",
+      "barcode": "7700112300",
+      "category": "Materials",
+      "icon": "🎛️",
+      "stock": 2,
+      "description": "Standard 12V 30A/40A SPDT automotive switching relay.",
+      "specs": "12V DC Coil, 4/5-Pin Plug-In",
+      "notes": ""
+    },
+    {
+      "id": "mat-009",
+      "name": "Headlight Relay",
+      "barcode": "7700112311",
+      "category": "Materials",
+      "icon": "💡",
+      "stock": 2,
+      "description": "High-current automotive headlight control relay assembly.",
+      "specs": "12V DC, Dual-Circuit High/Low Beam Support",
+      "notes": ""
+    },
+    {
+      "id": "mat-010",
+      "name": "Wiper",
+      "barcode": "7700112322",
+      "category": "Materials",
+      "icon": "🚘",
+      "stock": 2,
+      "description": "All-weather replacement windshield wiper blade assembly.",
+      "specs": "18-inch Universal Hook Mount, Graphite-Coated Rubber",
+      "notes": ""
+    }
+  ]
+}
